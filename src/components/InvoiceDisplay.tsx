@@ -155,6 +155,7 @@ export function InvoiceDisplay({ order, invoice, businessInfo, isLoading, error 
             <div className="text-sm space-y-1">
               <p className="font-semibold">{order.name}</p>
               <p>{order.address}</p>
+              {order.landmark && <p className="text-xs text-muted-foreground">{order.landmark}</p>}
               <p>
                 {order.city}
                 {order.state && `, ${order.state}`}

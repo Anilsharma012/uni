@@ -123,6 +123,7 @@ router.get('/orders/:id', requireAuth, requireAdmin, async (req, res) => {
         phone: doc.phone || '',
         address1: address,
         address2: '',
+        landmark: doc.landmark || '',
         city: doc.city || derived.city || '',
         state: (doc.state && String(doc.state).trim()) ? doc.state : '',
         pincode: (doc.pincode && String(doc.pincode).trim()) ? doc.pincode : derived.pincode || '',
