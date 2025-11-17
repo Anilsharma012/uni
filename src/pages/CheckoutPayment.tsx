@@ -468,6 +468,16 @@ const CheckoutPayment = () => {
                     onChange={(e) => setCustomerDetails({ ...customerDetails, address: e.target.value })}
                   />
                 </div>
+                <div className="md:col-span-2">
+                  <Label htmlFor="landmark">Landmark</Label>
+                  <Input
+                    id="landmark"
+                    type="text"
+                    placeholder="e.g. Near Starbucks, Opposite XYZ Mall"
+                    value={customerDetails.landmark}
+                    onChange={(e) => setCustomerDetails({ ...customerDetails, landmark: e.target.value })}
+                  />
+                </div>
                 <div>
                   <Label htmlFor="city">City *</Label>
                   <Input
