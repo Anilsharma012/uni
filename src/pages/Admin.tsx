@@ -3977,6 +3977,9 @@ const handleProductSubmit = async (e: React.FormEvent) => {
                     {orderDetail.shipping?.address2 && (
                       <div className="md:col-span-2"><span className="text-muted-foreground">Address 2:</span> {orderDetail.shipping?.address2}</div>
                     )}
+                    {orderDetail.shipping?.landmark && (
+                      <div className="md:col-span-2"><span className="text-muted-foreground">Landmark:</span> {orderDetail.shipping?.landmark}</div>
+                    )}
                     <div><span className="text-muted-foreground">City:</span> {orderDetail.shipping?.city || '-'}</div>
                     <div><span className="text-muted-foreground">State:</span> {orderDetail.shipping?.state || '-'}</div>
                     <div><span className="text-muted-foreground">Pincode:</span> {orderDetail.shipping?.pincode || '-'}</div>
